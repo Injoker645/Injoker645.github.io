@@ -1,0 +1,267 @@
+{
+  "name": "Moaaz Tameer",
+  "headline": "Research Engineer in Machine Learning and Health Data — joining KTH in September 2026.",
+  "location": "Uppsala / Stockholm, Sweden",
+  "email": "moaaz645@gmail.com",
+  "cvUrl": "files/Moaaz-Tameer-CV.pdf",
+  "bio": [
+    "I work on applied machine learning where the messy parts matter: health data pipelines, forecasting under cold-start, and the gaps left by automated moderation systems.",
+    "Before the KTH role I’m finishing an MSc in Data Science at Uppsala University. The site is the central link for writing, selected projects, and a CV download."
+  ],
+  "interests": [
+    "ML for health & clinical decision support",
+    "Causal / trajectory modelling",
+    "NLP & content moderation under DSA-style constraints",
+    "Forecasting and practical data products"
+  ],
+  "social": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Injoker645"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/moaaz-tameer"
+    },
+    {
+      "label": "Medium",
+      "url": "https://medium.com/@moaaz645"
+    }
+  ],
+  "about": {
+    "lead": "Interdisciplinary by habit: take a user story, turn it into requirements, then into something that can ship.",
+    "paragraphs": [
+      "Technically I’m strongest in Python, SQL, Excel/Power BI, and ML work that has to survive contact with real operational data — forecasts, time series, and NLP in healthcare and FMCG settings.",
+      "From September 2026 I’ll join KTH in Stockholm for twelve months as a Research Engineer on CARE-AI (Causal Adaptive Reasoning for Effective Hospital Admission Interventions), supervised by Karl Henrik Johansson. The project builds ML models and interactive simulations over historical clinical data to understand care trajectories and reduce hospital readmissions. I’m the technical bridge between university researchers and hospital staff for a twelve-month clinical trial: secure pipelines over anonymised registry data, model integration into simulation software, and the clinician-facing interface.",
+      "After that stretch I move on to a PhD. This page will grow as DiVA links, new write-ups, and cleaner project pages land."
+    ]
+  },
+  "experience": [
+    {
+      "role": "Research Engineer in Machine Learning and Health Data",
+      "org": "KTH Royal Institute of Technology",
+      "location": "Stockholm, Sweden",
+      "dates": "Sept 2026 – Sept 2027 (upcoming)",
+      "summary": "CARE-AI — Causal Adaptive Reasoning for Effective Hospital Admission Interventions. Supervisor: Karl Henrik Johansson.",
+      "bullets": [
+        "Build secure software pipelines to combine and process large, anonymised health datasets from regional registries.",
+        "Optimise AI code and integrate predictive models into the project’s simulation software.",
+        "Develop the software interface for a tool meant to support clinical decisions.",
+        "Act as the technical link between university researchers and hospital staff, with system support during a 12-month clinical trial."
+      ]
+    },
+    {
+      "role": "Data Consultant",
+      "org": "Fyris AI",
+      "location": "Uppsala, Sweden",
+      "dates": "Jan 2026",
+      "bullets": [
+        "Assisted on an ML project for ER patient demand prediction used in scheduling.",
+        "Developed and pitched market-intelligence solutions to clients in the physical sciences R&D domain."
+      ]
+    },
+    {
+      "role": "Data Analyst (Innovation Department)",
+      "org": "Samsung Electronics",
+      "location": "Riyadh, Saudi Arabia",
+      "dates": "Feb 2024 – Aug 2024",
+      "bullets": [
+        "Owned ETL for home appliances data: quality checks, new streams, and weekly forecasts for cross-department meetings.",
+        "Automated checks with VBA and self-updating Excel dashboards.",
+        "Cleared a large backlog of anomalous transactions — on the order of ~10,000 fraudulent or erroneous units."
+      ]
+    },
+    {
+      "role": "Data Analyst",
+      "org": "KFSH & RC",
+      "location": "Remote / Saudi Arabia",
+      "dates": "Mar 2024",
+      "bullets": [
+        "Helped clean and define the data dictionary for a procedures dashboard in Power BI."
+      ]
+    },
+    {
+      "role": "Data Analyst",
+      "org": "Xflow Research Ltd.",
+      "location": "Islamabad, Pakistan",
+      "dates": "Feb 2023 – May 2023",
+      "bullets": [
+        "Independent R&D on large live network-stream datasets under CEO supervision.",
+        "Iterated features from customer conversations until two new project directions emerged.",
+        "Had to learn a new domain quickly and ship imperfect prototypes so clients could steer the work."
+      ]
+    },
+    {
+      "role": "Research Assistant",
+      "org": "ONT Lab, NUST",
+      "location": "Islamabad, Pakistan",
+      "dates": "Feb 2022 – Dec 2022",
+      "bullets": [
+        "Led work on extracting insights from large network traffic (~1 GB/min).",
+        "Mentored the summer interns’ data team.",
+        "Organised lab servers for storage, processing, and pipelining of a heavy data source."
+      ]
+    },
+    {
+      "role": "Volunteer Database Engineer",
+      "org": "Sunbeam Schools",
+      "location": "Pakistan",
+      "dates": "Oct 2020 – Mar 2021",
+      "bullets": [
+        "Designed schema for an NGO school system."
+      ]
+    },
+    {
+      "role": "Community Service",
+      "org": "NUST",
+      "location": "Islamabad, Pakistan",
+      "dates": "Jan 2023 – May 2023",
+      "bullets": [
+        "Worked on improving awareness of sexual harassment protective measures."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "Master’s thesis — harmful comment evasion & detection on short-form video",
+      "subtitle": "Uppsala University · 2026",
+      "meta": "DiVA link forthcoming",
+      "summary": "Social platforms lean hard on automated moderation; residual harmful content still slips through, especially where harm is implied rather than explicit. The thesis work annotated comments across YouTube Shorts, TikTok, and Instagram Reels with a ToS-grounded taxonomy, then benchmarked transformer classifiers against simpler baselines. Public tooling from that effort lives in ToSMod.",
+      "links": [
+        {
+          "label": "ToSMod on GitHub",
+          "url": "https://github.com/Injoker645/ToSMod"
+        }
+      ]
+    },
+    {
+      "title": "CARE-AI (upcoming)",
+      "subtitle": "KTH · Karl Henrik Johansson",
+      "meta": "Sept 2026 – Sept 2027",
+      "summary": "Causal adaptive reasoning and simulation for hospital admission interventions — predicting and reducing readmissions from historical clinical trajectories, with a clinician-facing tool in a live trial setting."
+    },
+    {
+      "title": "Health Insurance Grouping",
+      "subtitle": "Inter-University Big Data Challenge 2022 · STEM Fellowship Journal preprint",
+      "meta": "Roche Research Solution Award — 3rd place",
+      "summary": "Collaborative work on health-insurance user grouping with supervised and unsupervised clustering. Authors: Haris Ahmed Siddiqui (ASU), Moaaz Tameer Islam (NUST), Muhammad Chaudry (Anglia Ruskin).",
+      "links": [
+        {
+          "label": "ResearchGate preprint",
+          "url": "https://www.researchgate.net/publication/376410440_Health_Insurance_Grouping"
+        },
+        {
+          "label": "GitHub (archived)",
+          "url": "https://github.com/Injoker645/Inter-University-Big-Data-Challenge-2022"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "title": "Forecasting New Product Sales in Vending Machines",
+      "meta": "Apr 2026 · Medium / Kairi AI",
+      "summary": "Cold-start forecasting with Impact Solution: weekly aggregation choices, leakage-aware splits, hierarchical fallbacks when lag features are empty, and why a simpler dashboard sometimes beats a confident model.",
+      "links": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/kairi-ai/forecasting-new-product-sales-in-vending-machines-dab58184eea1"
+        }
+      ]
+    },
+    {
+      "title": "Unravelling Gender Biases in Medical AI Models",
+      "meta": "Jul 2023 · Medium / Kairi AI",
+      "summary": "On evaluating medical LLMs for gender-biased failure modes that standard benchmarks don’t surface cleanly.",
+      "links": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/kairi-ai/unravelling-gender-biases-in-medical-ai-models-5625a42940f7"
+        }
+      ]
+    },
+    {
+      "title": "The Lies Data Tell Us: Video Game Sales",
+      "meta": "Dec 2021 · Medium / Kairi AI",
+      "summary": "An early EDA piece on how aggregate sales numbers mislead if you don’t question the unit of analysis.",
+      "links": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/kairi-ai/the-lies-data-tell-us-video-game-sales-821e6ab6c4f7"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "tag": "Thesis tooling",
+      "title": "ToSMod",
+      "summary": "Self-hosted workbench for annotating and classifying harmful short-form-video comments with platform Terms of Service in the loop. Built as thesis infrastructure, then generalised for other moderation studies.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Injoker645/ToSMod"
+        }
+      ]
+    },
+    {
+      "tag": "Hackathon",
+      "title": "Epiroc last-mile ETA",
+      "summary": "XGBoost ETA models and a Streamlit suite (lane explorer, collision-free what-if simulator, model explainer) for the Epiroc last-mile delivery hackathon.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Injoker645/epiroc-hackathon"
+        }
+      ]
+    },
+    {
+      "tag": "Industry collaboration",
+      "title": "New product release forecasting",
+      "summary": "Semester project with Impact Solution on vending cold-start sales forecasts. Company code stays private; the public write-up covers the modelling decisions and wrong turns.",
+      "links": [
+        {
+          "label": "Medium article",
+          "url": "https://medium.com/kairi-ai/forecasting-new-product-sales-in-vending-machines-dab58184eea1"
+        }
+      ]
+    },
+    {
+      "tag": "Bachelor project",
+      "title": "Network Insights",
+      "summary": "Tried working from raw PCAP (uncompressed traffic) through big-data and data-centre options, ending in a local web app that recorded, processed, and dashboarded insights quickly, with DNNs for prediction. Built at ONT Lab / NUST.",
+      "links": []
+    },
+    {
+      "tag": "Learning project",
+      "title": "PubMed Tagger",
+      "summary": "Early NLP work predicting tags for COVID-related PubMed papers (BERT and sequential baselines). Kept as a cleaned learning repo; older duplicate material is archived.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Injoker645/NLP"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "MSc Data Science (ML & Stats track)",
+      "subtitle": "Uppsala University · Uppsala, Sweden",
+      "meta": "2024 – June 2026",
+      "summary": "GPA 3.65/4.00. Electives include Design Health Innovations and a Hospital Data Integration project."
+    },
+    {
+      "title": "BE Software Engineering",
+      "subtitle": "National University of Sciences & Technology (NUST) · Islamabad, Pakistan",
+      "meta": "Class of 2023",
+      "summary": "High Achiever Gold Medal 2022. Electives in ML, data warehousing, and NLP."
+    }
+  ],
+  "awards": [
+    "3rd place — Huawei ICT Innovation Global Competition 2023",
+    "3rd place — Roche Research Solution Award, Inter-University Big Data Challenge 2022",
+    "High Achiever Gold Medal 2022 — NUST",
+    "GRE 158V / 164Q / 4.0W · IELTS 8.5"
+  ]
+}
