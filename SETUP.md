@@ -1,17 +1,18 @@
-# Setup notes
+# Setup
 
-## Repo name
+## Ship checklist
 
-Preferred GitHub name: **`Injoker645.github.io`**  
-Current clone name may still be `academic-cv` until renamed in GitHub settings.
+1. Merge this branch to `main` (or pull latest `main`).
+2. On GitHub: **Rename** `academic-cv` → `Injoker645.github.io`.
+3. Settings → Pages → Source: **GitHub Actions**.
+4. On your machine under `C:\Kaam`, run:
 
-Suggested description: `Personal site for Moaaz Tameer — research, writing, and selected projects.`
+```powershell
+bash Injoker645.github.io\_ops\scripts\apply-repo-updates.sh --repos-dir C:\Kaam
+```
 
-## Private hub
+5. Privatize `assignz`; delete forks listed in `_ops/repo-updates/FORKS_DELETE.md`; archive repos marked archived in `_ops/AGENT_HUB.md`.
 
-Full agent context, triage log, and README apply scripts are **not** in this public repo.  
-Bootstrap archive from the cloud agent run: `kaam-private-bootstrap.tar.gz` → intended path `C:\Kaam\kaam-private`.
+## Cloud agent limits
 
-## Cloud agent limitation
-
-The Cursor cloud token for this run can push to **this** repository only. It cannot create `kaam-private`, privatize `assignz`, delete forks, or open PRs on ToSMod / other repos. Do those from your machine with personal `gh` auth (see private hub `LOCAL_SETUP.md`).
+This environment can push to the site repo only. It cannot rename the repo, enable Pages via API, create `kaam-private`, or push README PRs to other repositories. Those steps need your GitHub account (UI or local `gh`).

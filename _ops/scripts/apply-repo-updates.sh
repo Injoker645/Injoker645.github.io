@@ -35,8 +35,9 @@ OPS_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 PATCHES_DIR="$OPS_DIR/repo-updates"
 
 if [[ -z "$REPOS_DIR" ]]; then
-  # Parent of _ops/ — works for C:\Kaam\_ops or /workspace/_ops layouts
-  REPOS_DIR="$(cd "$OPS_DIR/.." && pwd)"
+  # Default: parent of the site repo so clones sit beside Injoker645.github.io under C:\Kaam
+  SITE_ROOT="$(cd "$OPS_DIR/.." && pwd)"
+  REPOS_DIR="$(cd "$SITE_ROOT/.." && pwd)"
 fi
 
 REPOS=(

@@ -123,10 +123,10 @@
   ],
   "research": [
     {
-      "title": "Master’s thesis — harmful comment evasion & detection on short-form video",
-      "subtitle": "Uppsala University · 2026",
+      "title": "Cracks in the Feed: Harmful Comment Evasion and Detection on Short-Form Video Platforms Under the EU Digital Services Act",
+      "subtitle": "Master’s thesis · Uppsala University · 2026",
       "meta": "DiVA link forthcoming",
-      "summary": "Social platforms lean hard on automated moderation; residual harmful content still slips through, especially where harm is implied rather than explicit. The thesis work annotated comments across YouTube Shorts, TikTok, and Instagram Reels with a ToS-grounded taxonomy, then benchmarked transformer classifiers against simpler baselines. Public tooling from that effort lives in ToSMod.",
+      "summary": "Social platforms lean hard on automated moderation; residual harmful content still slips through, especially where harm is implied rather than explicit. Annotated comments across YouTube Shorts, TikTok, and Instagram Reels with a ToS-grounded taxonomy, then benchmarked transformer classifiers against simpler baselines. Public tooling from that effort lives in ToSMod.",
       "links": [
         {
           "label": "ToSMod on GitHub",

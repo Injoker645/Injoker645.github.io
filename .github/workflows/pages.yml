@@ -24,13 +24,20 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Build site bundle
+        run: |
+          mkdir -p _site
+          cp index.html .nojekyll _site/
+          cp -r assets data files images _site/
+          # Keep ops / agent files out of the public Pages artifact
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment

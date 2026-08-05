@@ -1,27 +1,25 @@
 # .agentcontext
-version: 2026-08-01.1
-synced_from: kaam-private
+version: 2026-08-05.1
+synced_from: _ops/AGENT_HUB.md
 role: public-site
 
 ## What this repo is
 Static personal portfolio for Moaaz Tameer (Injoker645). Target URL: https://injoker645.github.io/
-Content source of truth for the page: data/site.json
+Content source of truth: data/site.json
 CV: files/Moaaz-Tameer-CV.pdf
+Ops kit (READMEs for other repos, apply script): _ops/ (not published to Pages)
 
 ## Do
-- Keep the site simple and static. Prefer editing data/site.json over inventing new frameworks.
-- Preserve authentic voice (direct, specific). No emoji-slop READMEs or fake publications.
-- If facts are missing (DiVA link, photo, hackathon extras), leave placeholders or ask — do not invent.
+- Keep the site simple and static. Prefer editing data/site.json.
+- Preserve authentic voice. No emoji-slop or fake publications.
+- If facts are missing, leave placeholders — do not invent.
 
 ## Don't
-- Commit secrets, local TODO dumps, or private employer code.
-- Reintroduce HugoBlox / heavy CMS scaffolding unless explicitly requested.
-- Push assumed affiliations, metrics, or paper titles that conflict with CV / ToSMod without confirmation.
+- Commit secrets or employer code.
+- Reintroduce HugoBlox / heavy CMS scaffolding.
+- Publish `_ops` via Pages (workflow already filters).
 
-## Related hubs
-- Private context repo (full agent instructions, triage log, apply scripts): kaam-private (local: C:\Kaam\kaam-private)
-- Featured public code: ToSMod, epiroc-hackathon
+## Related
+- Featured code: ToSMod, epiroc-hackathon
 - Writing: https://medium.com/@moaaz645
-
-## When unsure
-Read kaam-private/AGENT_INSTRUCTIONS.md if available; otherwise ask the user in one batched question list.
+- Full triage: _ops/AGENT_HUB.md
