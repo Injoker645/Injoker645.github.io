@@ -149,10 +149,22 @@ img {
 }
 
 .headline {
-  margin: 1.1rem 0 1.35rem;
+  margin: 1.1rem 0 0.55rem;
   max-width: 36rem;
   color: var(--ink-soft);
   font-size: 1.18rem;
+}
+
+.tagline {
+  margin: 0 0 1.25rem;
+  max-width: 36rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+  font-style: italic;
+}
+
+.tagline[hidden] {
+  display: none;
 }
 
 .bio p {
@@ -351,6 +363,23 @@ img {
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 0.85rem;
+}
+
+.entry-featured {
+  border-color: rgba(31, 111, 106, 0.35);
+  box-shadow: var(--shadow);
+}
+
+.project-group + .project-group {
+  margin-top: 1.75rem;
+}
+
+.project-group-title {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: var(--sea);
 }
 
 .project-grid {

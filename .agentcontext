@@ -1,23 +1,35 @@
 # .agentcontext
-version: 2026-08-05.1
+version: 2026-12-01.1
 synced_from: _ops/AGENT_HUB.md
 role: public-site
 
 ## What this repo is
-Static personal portfolio for Moaaz Tameer (Injoker645). Target URL: https://injoker645.github.io/
+Static personal portfolio for Moaaz Tameer Islam (Injoker645).
+URL: https://injoker645.github.io/
 Content source of truth: data/site.json
 CV: files/Moaaz-Tameer-CV.pdf
-Ops kit (READMEs for other repos, apply script): _ops/ (not published to Pages)
+Ops kit: _ops/ (not published to Pages)
+
+## Current identity
+- Research Engineer at KTH (CARE-AI with Södersjukhuset), 2026–Present
+- MSc Data Science, Uppsala University (completed June 2026)
+- Latest preprint: https://doi.org/10.5281/zenodo.24730905
+- Master’s thesis: https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-596257
+- ORCID: https://orcid.org/0000-0002-2292-6571
 
 ## Do
 - Keep the site simple and static. Prefer editing data/site.json.
-- Preserve authentic voice. No emoji-slop or fake publications.
-- If facts are missing, leave placeholders — do not invent.
+- Research-first IA: current research and publications before chronological experience.
+- British English, no em dashes, no emoji-slop, no invented findings/deployments.
+- Distinguish ongoing research, preprints, theses, coursework and software.
 
 ## Don't
+- Describe the KTH role as upcoming / September 2026.
+- Claim a clinical trial has started or that readmissions have been reduced.
+- Call health data anonymised unless that wording is confirmed accurate.
+- Invent Scholar/ORCID/arXiv links; ORCID already verified via Zenodo.
 - Commit secrets or employer code.
-- Reintroduce HugoBlox / heavy CMS scaffolding.
-- Publish `_ops` via Pages (workflow already filters).
+- Publish `_ops` via Pages (workflow filters).
 
 ## Related
 - Featured code: ToSMod, epiroc-hackathon

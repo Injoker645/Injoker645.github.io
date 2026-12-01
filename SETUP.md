@@ -1,18 +1,20 @@
 # Setup
 
-## Ship checklist
+## Preview
 
-1. Merge this branch to `main` (or pull latest `main`).
-2. On GitHub: **Rename** `academic-cv` → `Injoker645.github.io`.
-3. Settings → Pages → Source: **GitHub Actions**.
-4. On your machine under `C:\Kaam`, run:
-
-```powershell
-bash Injoker645.github.io\_ops\scripts\apply-repo-updates.sh --repos-dir C:\Kaam
+```bash
+python3 scripts/inject_static_seo.py
+python3 -m http.server 8080
 ```
 
-5. Privatize `assignz`; delete forks listed in `_ops/repo-updates/FORKS_DELETE.md`; archive repos marked archived in `_ops/AGENT_HUB.md`.
+Open http://localhost:8080
 
-## Cloud agent limits
+## Deploy
 
-This environment can push to the site repo only. It cannot rename the repo, enable Pages via API, create `kaam-private`, or push README PRs to other repositories. Those steps need your GitHub account (UI or local `gh`).
+1. Merge to `main`
+2. GitHub Pages should rebuild from Actions or `main` branch root
+3. Live URL: https://injoker645.github.io/
+
+## Content edits
+
+Edit `data/site.json`, then re-run `python3 scripts/inject_static_seo.py` before committing if you want the static SEO snapshot refreshed locally. CI also runs the inject step for Actions-based Pages deploys.

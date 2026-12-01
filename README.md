@@ -1,13 +1,14 @@
 # Injoker645.github.io
 
-Personal portfolio for **Moaaz Tameer** — static HTML / CSS / JS + `data/site.json`.
+Personal academic portfolio for **Moaaz Tameer Islam** — static HTML / CSS / JS + `data/site.json`.
 
-Live target: **https://injoker645.github.io/** (rename this repo from `academic-cv` and enable GitHub Pages).
+Live site: **https://injoker645.github.io/**
 
 ## Preview locally
 
 ```bash
-python -m http.server 8080
+python3 scripts/inject_static_seo.py   # optional; also runs in Pages CI
+python3 -m http.server 8080
 ```
 
 ## Edit content
@@ -17,13 +18,13 @@ python -m http.server 8080
 | [`data/site.json`](data/site.json) | Almost all page copy |
 | [`files/Moaaz-Tameer-CV.pdf`](files/Moaaz-Tameer-CV.pdf) | CV download |
 | [`images/profile.png`](images/profile.png) | Portrait |
-| [`_ops/`](_ops/) | README patches + apply script for other GitHub repos (not deployed to Pages) |
+| [`scripts/inject_static_seo.py`](scripts/inject_static_seo.py) | JSON-LD + noscript snapshot for Pages |
+| [`_ops/`](_ops/) | README patches for other repos (not deployed) |
 
 ## Deploy
 
-Settings → Pages → Source: **GitHub Actions** (workflow: `.github/workflows/pages.yml`).
-
-Suggested GitHub description: `Personal site for Moaaz Tameer — research, writing, and selected projects.`
+Settings → Pages → Source: **GitHub Actions** (or branch deploy from `main`).  
+Workflow: `.github/workflows/pages.yml`.
 
 ## Agent notes
 

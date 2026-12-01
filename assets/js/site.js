@@ -13,13 +13,13 @@
 
   function setText(id, value) {
     const node = el(id);
-    if (node) node.textContent = value;
+    if (node) node.textContent = value || "";
   }
 
   function renderBio(paragraphs) {
     const root = el("bio");
     root.innerHTML = "";
-    paragraphs.forEach(function (text) {
+    (paragraphs || []).forEach(function (text) {
       const p = document.createElement("p");
       p.textContent = text;
       root.appendChild(p);
@@ -29,7 +29,7 @@
   function renderInterests(items) {
     const root = el("interests");
     root.innerHTML = "";
-    items.forEach(function (item) {
+    (items || []).forEach(function (item) {
       const li = document.createElement("li");
       li.textContent = item;
       root.appendChild(li);
@@ -39,7 +39,7 @@
   function renderSocial(items) {
     const root = el("social");
     root.innerHTML = "";
-    items.forEach(function (item) {
+    (items || []).forEach(function (item) {
       const a = document.createElement("a");
       a.href = item.url;
       a.target = "_blank";
@@ -50,10 +50,11 @@
   }
 
   function renderAbout(about) {
-    setText("about-lead", about.lead);
+    if (!about) return;
+    setText("about-lead", about.lead || "");
     const body = el("about-body");
     body.innerHTML = "";
-    about.paragraphs.forEach(function (text) {
+    (about.paragraphs || []).forEach(function (text) {
       const p = document.createElement("p");
       p.textContent = text;
       body.appendChild(p);
@@ -80,7 +81,7 @@
   function renderExperience(items) {
     const root = el("experience-list");
     root.innerHTML = "";
-    items.forEach(function (item) {
+    (items || []).forEach(function (item) {
       const article = document.createElement("article");
       article.className = "entry";
 
@@ -123,12 +124,17 @@
     });
   }
 
-  function renderStack(targetId, items) {
+  function renderStack(targetId, items, options) {
     const root = el(targetId);
+    if (!root) return;
     root.innerHTML = "";
-    items.forEach(function (item) {
+    const opts = options || {};
+
+    (items || []).forEach(function (item, index) {
       const article = document.createElement("article");
-      article.className = "entry";
+      article.className = "entry" + (opts.featuredFirst && index === 0 ? " entry-featured" : "");
+
+      if (item.id) article.id = item.id;
 
       const top = document.createElement("div");
       top.className = "entry-top";
@@ -174,32 +180,61 @@
   function renderProjects(items) {
     const root = el("projects-list");
     root.innerHTML = "";
-    items.forEach(function (item) {
-      const article = document.createElement("article");
-      article.className = "project";
 
-      const tag = document.createElement("span");
-      tag.className = "tag";
-      tag.textContent = item.tag;
-      article.appendChild(tag);
+    const groups = [];
+    const byGroup = {};
 
-      const title = document.createElement("h3");
-      title.textContent = item.title;
-      article.appendChild(title);
+    (items || []).forEach(function (item) {
+      const group = item.group || "Projects";
+      if (!byGroup[group]) {
+        byGroup[group] = [];
+        groups.push(group);
+      }
+      byGroup[group].push(item);
+    });
 
-      const summary = document.createElement("p");
-      summary.textContent = item.summary;
-      article.appendChild(summary);
+    groups.forEach(function (group) {
+      const section = document.createElement("div");
+      section.className = "project-group";
 
-      renderLinks(article, item.links);
-      root.appendChild(article);
+      const heading = document.createElement("h3");
+      heading.className = "project-group-title";
+      heading.textContent = group;
+      section.appendChild(heading);
+
+      const grid = document.createElement("div");
+      grid.className = "project-grid";
+
+      byGroup[group].forEach(function (item) {
+        const article = document.createElement("article");
+        article.className = "project";
+
+        const tag = document.createElement("span");
+        tag.className = "tag";
+        tag.textContent = item.tag;
+        article.appendChild(tag);
+
+        const title = document.createElement("h3");
+        title.textContent = item.title;
+        article.appendChild(title);
+
+        const summary = document.createElement("p");
+        summary.textContent = item.summary;
+        article.appendChild(summary);
+
+        renderLinks(article, item.links);
+        grid.appendChild(article);
+      });
+
+      section.appendChild(grid);
+      root.appendChild(section);
     });
   }
 
   function renderAwards(items) {
     const root = el("awards-list");
     root.innerHTML = "";
-    items.forEach(function (item) {
+    (items || []).forEach(function (item) {
       const li = document.createElement("li");
       li.textContent = item;
       root.appendChild(li);
@@ -243,24 +278,39 @@
 
       setText("name", data.name);
       setText("headline", data.headline);
+      setText("tagline", data.tagline || "");
       setText("location", data.location);
       el("portrait").alt = "Portrait of " + data.name;
+
+      const tagline = el("tagline");
+      if (tagline) {
+        tagline.hidden = !data.tagline;
+      }
 
       renderBio(data.bio);
       renderInterests(data.interests);
       renderSocial(data.social);
 
       const email = el("email-link");
-      email.href = "mailto:" + data.email;
-      email.textContent = data.email;
+      if (email) {
+        email.href = "mailto:" + data.email;
+        email.textContent = data.email;
+      }
 
-      el("cv-link").href = data.cvUrl;
+      const cv = el("cv-link");
+      if (cv) cv.href = data.cvUrl;
+
+      const preprint = el("preprint-link");
+      if (preprint && data.preprintUrl) {
+        preprint.href = data.preprintUrl;
+      }
 
       renderAbout(data.about);
-      renderExperience(data.experience);
-      renderStack("research-list", data.research);
-      renderStack("writing-list", data.writing);
+      renderStack("research-list", data.currentResearch, { featuredFirst: true });
+      renderStack("publications-list", data.publications);
       renderProjects(data.projects);
+      renderStack("writing-list", data.writing);
+      renderExperience(data.experience);
       renderStack("education-list", data.education);
       renderAwards(data.awards);
     } catch (error) {
